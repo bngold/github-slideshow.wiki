@@ -1,0 +1,1 @@
+![](https://storage.googleapis.com/exceedlms-external-uploads-production/uploads/resource_course_pictures/targets/20357/full_size/asset-monetization-cover-600x338-2.png)
